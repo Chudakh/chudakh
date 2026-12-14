@@ -18,6 +18,7 @@
 ## 🌐 Связаться со мной
 
 [![Почта](https://img.shields.io/badge/Почта-C84032?style=flat-square&logo=gmail&logoColor=white)](mailto:chudakh163@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@chudakh-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/chudakh)
 
 ## 💻 Технологии
 
